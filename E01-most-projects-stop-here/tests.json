@@ -1,0 +1,14 @@
+[
+  {"q": "How many days do I have to return an item?",            "source": "returns",  "fact": "30 days"},
+  {"q": "Will my refund go back to my card?",                    "source": "returns",  "fact": "original payment card"},
+  {"q": "How long does standard shipping take?",                 "source": "shipping", "fact": "3 to 5 working days"},
+  {"q": "Is express shipping faster?",                           "source": "shipping", "fact": "1 working day"},
+  {"q": "My item arrived damaged, what should I do?",            "source": "damaged",  "fact": "48 hours"},
+  {"q": "The box turned up smashed. Now what?",                  "source": "damaged",  "fact": "48 hours"},
+  {"q": "Does the warranty cover accidental damage?",            "source": "warranty", "fact": "not accidental damage"},
+  {"q": "Can I cancel my order before it ships?",                "source": "cancel",   "fact": "until it ships"},
+  {"q": "Where can I download my invoice?",                      "source": "invoice",  "fact": "account page"},
+  {"q": "Do you have a shop in Paris?",                          "source": null,       "fact": null},
+  {"q": "Can I get a student discount?",                         "source": null,       "fact": null},
+  {"q": "Which laptop is best for gaming?",                      "source": null,       "fact": null}
+]
